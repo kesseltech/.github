@@ -9,10 +9,6 @@
   Ein neues ERP für Zulieferer und Auftragsfertiger. Erster Baustein: die Auftragserfassung.
 </p>
 
-<p align="center">
-  Stuttgart, Deutschland
-</p>
-
 ---
 
 **KesselTech** baut ein neues ERP für Zulieferer und Auftragsfertiger im Mittelstand: vom Angebot über Auftrag, Arbeitsplan und Fertigung bis zu Lieferschein und Rechnung, mit Zeichnungsindex, Abrufen und Kapazität im Kern. Die Buchhaltung bleibt über DATEV beim Steuerberater. Das ERP ist im Bau; wir entwickeln es zusammen mit wenigen Pilotbetrieben, zuerst in der Region Stuttgart.
@@ -23,8 +19,8 @@ Wie gut sie zu einem Betrieb passt, zeigt der Erfassungs-Check an 30 bis 50 sein
 
 ### Team
 
-- **Ole** 
-- **Jeremy** 
-- **Nils** 
+- **Ole**
+- **Jeremy**
+- **Nils**
 
 <sub>KesselTech GbR · Stuttgart, Deutschland</sub>
