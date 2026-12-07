@@ -1,8 +1,9 @@
 apiVersion: vendir.k14s.io/v1alpha1
 kind: Config
 directories:
-  # Public repository: only the two logos the profile shows, never the manifest (it lists the whole
-  # private release) and never the handbook (handbook CODE-8). Renovate raises the tag.
+  # Public repository: only the two logos the profile shows and the logo on a white plate that the
+  # email signatures of the brand load from here; never the manifest (it lists the whole private
+  # release) and never the handbook (handbook CODE-8). Renovate raises the tag.
   - path: external/brand
     contents:
       - path: .
@@ -11,6 +12,7 @@ directories:
           ref: v0.6.2
         includePaths:
           - dist/logo/png/kessel-logo-horizontal-navy.png
+          - dist/logo/png/kessel-logo-horizontal-navy-plate.png
           - dist/logo/png/kessel-logo-horizontal-white.png
         legalPaths: []
         newRootPath: dist
