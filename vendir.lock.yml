@@ -2,10 +2,12 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: 'chore(release): v0.6.3...'
-      sha: d70054bb0749e82a6c1f3eddaa7a235f0a2819b6
+      commitTitle: 'feat!: adopt the new Turm-K and prepare brand 4.0.0 (#46)...'
+      sha: 2263e9912938a72b2809d9141780b1b6dd1218d9
       tags:
-      - v0.6.3
-    path: .
+      - v4.0.0
+    path: release
+  - manual: {}
+    path: logo
   path: external/brand
 kind: LockConfig

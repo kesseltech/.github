@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# Copies the logos of the brand release to the addresses that signatures, sent mails and the profile
+# load. With --check it only compares. Run it after every `vendir sync`.
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")/../external/brand"
+
+status=0
+publish() {
+	local from="release/logo/png/$1" to="logo/png/$2"
+	if [[ $mode == --check ]]; then
+		cmp -s "$from" "$to" && return
+		echo "❌ external/brand/$to differs from the release; run scripts/publish-logos" >&2
+		status=1
+	else
+		cp "$from" "$to"
+	fi
+}
+
+mode="${1:-}"
+publish kessel-logo-horizontal-color-on-light-2560.png kessel-logo-horizontal-navy.png
+publish kessel-logo-horizontal-white-on-dark-2560.png kessel-logo-horizontal-white.png
+publish kessel-logo-horizontal-x-plate-color-on-any-376.png kessel-logo-horizontal-navy-plate.png
+exit "$status"
