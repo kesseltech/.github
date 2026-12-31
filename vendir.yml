@@ -2,17 +2,22 @@ apiVersion: vendir.k14s.io/v1alpha1
 kind: Config
 directories:
   # Public repository: only the two logos the profile shows and the logo on a white plate that the
-  # email signatures of the brand load from here; never the manifest (it lists the whole private
-  # release) and never the handbook (handbook CODE-8). Renovate raises the tag.
+  # email signatures of the brand load; never the manifest (it lists the whole private release) and
+  # never the handbook (handbook CODE-8). Renovate raises the tag.
   - path: external/brand
     contents:
-      - path: .
+      # The files of the release under their own names.
+      - path: release
         git:
           url: https://github.com/kesseltech/brand.git
-          ref: v0.6.3
+          ref: v4.0.0
         includePaths:
-          - dist/logo/png/kessel-logo-horizontal-navy.png
-          - dist/logo/png/kessel-logo-horizontal-navy-plate.png
-          - dist/logo/png/kessel-logo-horizontal-white.png
+          - dist/logo/png/kessel-logo-horizontal-color-on-light-2560.png
+          - dist/logo/png/kessel-logo-horizontal-white-on-dark-2560.png
+          - dist/logo/png/kessel-logo-horizontal-x-plate-color-on-any-376.png
         legalPaths: []
         newRootPath: dist
+      # The addresses that sent mails, signatures and the profile load. They never change, so
+      # scripts/publish-logos copies the release there; vendir leaves the folder alone.
+      - path: logo
+        manual: {}
