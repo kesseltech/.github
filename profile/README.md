@@ -6,16 +6,16 @@
 </p>
 
 <p align="center">
-  Ein neues ERP für Zulieferer und Auftragsfertiger. Erster Baustein: die Auftragserfassung.
+  Das ERP für Betriebe, die Ordnung wollen
 </p>
 
 ---
 
-**KesselTech** baut ein neues ERP für Zulieferer und Auftragsfertiger im Mittelstand: vom Angebot über Auftrag, Arbeitsplan und Fertigung bis zu Lieferschein und Rechnung, mit Zeichnungsindex, Abrufen und Kapazität im Kern. Die Buchhaltung bleibt über DATEV beim Steuerberater. Das ERP ist im Bau; wir entwickeln es zusammen mit wenigen Pilotbetrieben, zuerst in der Region Stuttgart.
+**KesselTech** aus Stuttgart baut ein eigenes ERP mit KI im Kern für Betriebe, die etwas herstellen, darunter Zulieferer und Lohnfertiger. Es führt vom Angebot über Auftrag und Lieferschein bis zur Rechnung in einem Programm. Die Buchhaltung bleibt beim Steuerbüro, das die Rechnungen als DATEV-Export bekommt.
 
-Den ersten Baustein gibt es heute: die **Auftragserfassung**. Sie läuft neben dem bestehenden ERP, liest Bestellungen aus E-Mails (PDF, Mailtext, Excel, CSV), zeigt zu jedem Feld die Stelle im Original und übergibt Aufträge erst nach Freigabe durch einen Menschen, als Importdatei für das ERP des Betriebs.
+Bestellungen aus E-Mail, PDF oder Excel liest das ERP aus. Ein Auftrag wird daraus erst, wenn ein Mensch ihn freigibt. Die KI-Modelle laufen nur in der EU, und mit Kundendaten trainieren wir keine Modelle.
 
-Wie gut sie zu einem Betrieb passt, zeigt der Erfassungs-Check an 30 bis 50 seiner echten Bestellungen.
+Das ERP ist in Entwicklung. Wir suchen Pilotbetriebe, die es mit uns aufbauen: [kesseltech.de](https://kesseltech.de)
 
 ### Team
 
